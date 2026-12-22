@@ -3,7 +3,7 @@
 *Currently in active development — co-built with my friend and co-founder **Myla**. Since we're still working on the full game, this repo only includes a selection of the Luau modules I've personally contributed.*
 
 ## About the Game
-A multiplayer interior design game built in Roblox Studio using Luau (`--!strict`). Players in a server get randomised aesthetic themes (like *Gothic Bathroom* or *Tuscan Kitchen*), browse an interactive in-game furniture catalogue, customise colours and patterns in real time, and vote on each other's builds. All under a 6 minute time limit!
+A multiplayer interior design game built in Roblox Studio using Luau (--!strict). Players in a server get randomised aesthetic themes (like Gothic Bathroom or Tuscan Kitchen), browse MYKEA (our play on words mix of Mia + Myla), an interactive in-game furniture catalogue, customise colours and patterns in real time, and vote on each other's builds. All under a 6-minute time limit.
 
 ## What's Included
 * `CatalogUI.client.luau` — Interactive in-game furniture shop UI
