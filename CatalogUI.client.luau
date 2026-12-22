@@ -1,6 +1,6 @@
 --!strict
 -- CatalogUI.client.lua
--- The MYKEA-style catalog panel with all available furniture pieces.
+-- MYKEA (Mia + Myla) in-game furniture catalog panel, was like a play on words
 -- Click a piece to enter PLACING mode (handled by FurniturePlacer).
 
 local Players           = game:GetService("Players")
